@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.example.modul8_navigation_drawer.HomeFragment"
+        android:label="@string/menu_home"
+        tools:layout="@layout/fragment_inbox" />
+
+    <fragment
+        android:id="@+id/nav_gallery"
+        android:name="com.example.modul8_navigation_drawer.GalleryFragment"
+        android:label="@string/menu_gallery"
+        tools:layout="@layout/fragment_inbox" />
+
+    <fragment
+        android:id="@+id/nav_slideshow"
+        android:name="com.example.modul8_navigation_drawer.SlideshowFragment"
+        android:label="@string/menu_slideshow"
+        tools:layout="@layout/fragment_inbox" />
+
+    <fragment
+        android:id="@+id/nav_inbox"
+        android:name="com.example.modul8_navigation_drawer.InboxFragment"
+        android:label="@string/menu_inbox"
+        tools:layout="@layout/fragment_inbox" />
+
+    <fragment
+        android:id="@+id/nav_draft"
+        android:name="com.example.modul8_navigation_drawer.DraftFragment"
+        android:label="Draft"
+        tools:layout="@layout/fragment_inbox" />
+
+    <activity
+        android:id="@+id/nav_subway"
+        android:name="com.example.modul8_navigation_drawer.UnreadActivity"
+        android:label="Unread Mail"
+        tools:layout="@layout/fragment_inbox" />
+
+    <activity
+        android:id="@+id/nav_send"
+        android:name="com.example.modul8_navigation_drawer.SendActivity"
+        android:label="Send"
+        tools:layout="@layout/fragment_inbox" />
+
+</navigation>

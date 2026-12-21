@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Kalkulator Bangun Ruang"
+        android:textAllCaps="true"
+        android:layout_margin="20dp" />
+
+    <!-- Baris 1 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/btn_persegi"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Persegi"
+            android:layout_margin="5dp"/>
+
+        <Button
+            android:id="@+id/btn_segitiga"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Segitiga"
+            android:layout_margin="5dp"/>
+    </LinearLayout>
+
+    <!-- Baris 2 (INI YANG KURANG) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/btn_kubus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kubus"
+            android:layout_margin="5dp"/>
+
+        <Button
+            android:id="@+id/btn_tabung"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tabung"
+            android:layout_margin="5dp"/>
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/gradient_background">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            tools:ignore="ExtraText">
+
+            <ImageView
+                android:id="@+id/imageView2"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="10dp"
+                android:adjustViewBounds="true"
+                app:srcCompat="@drawable/logo_uniku" />
+
+            <TextView
+                android:id="@+id/textView2"
+                style="@style/Judul"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="FORMULIR PENDAFTARAN MAHASISWA"
+                android:textAlignment="center" />
+
+            <TextView
+                style="@style/subJudul"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Nama" />
+
+            <EditText
+                android:id="@+id/editTextNama"
+                style="@style/CustomEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Masukan Nama Anda"
+                android:inputType="textPersonName" />
+
+            <TextView
+                style="@style/subJudul"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Email" />
+
+            <EditText
+                android:id="@+id/edtEmail"
+                style="@style/CustomEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:hint="Masukan Email Anda"
+                android:inputType="textEmailAddress" />
+
+            <TextView
+                style="@style/subJudul"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Jenis Kelamin" />
+
+            <RadioGroup
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:textAlignment="center">
+
+                <RadioButton
+                    style="@style/subJudul"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Laki-Laki" />
+
+                <RadioButton
+                    style="@style/subJudul"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Perempuan" />
+            </RadioGroup>
+
+            <TextView
+                style="@style/subJudul"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Nomor Hanphone" />
+
+            <EditText
+                style="@style/CustomEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Masukan Nomor Handphone Anda"
+                android:inputType="phone" />
+
+            <TextView
+                style="@style/subJudul"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tempat Lahir" />
+
+            <EditText
+                style="@style/CustomEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Masukan Tempat Lahir"
+                android:inputType="text" />
+
+            <TextView
+                style="@style/subJudul"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tanggal Lahir" />
+
+            <EditText
+                style="@style/CustomEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Masukan Tanggal Lahir"
+                android:inputType="date" />
+
+            <TextView
+                style="@style/subJudul"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Masukan Alamat" />
+
+            <EditText
+                android:id="@+id/editTextTextMultiLine"
+                style="@style/CustomEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="start|top"
+                android:hint="Masukan Alamat"
+                android:inputType="textMultiLine" />
+
+            <CheckBox
+                android:id="@+id/checkBox"
+                style="@style/subJudul"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Data yang telah di isi sudah benar" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="16dp">
+
+                <Button
+                    android:id="@+id/btn_simpan"
+                    style="@style/newButton"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="4dp"
+                    android:text="Simpan"
+                    android:textColor="@color/black"
+                    app:backgroundTint="@color/orange" />
+
+                <Button
+                    android:id="@+id/btn_kembali"
+                    style="@style/newButton"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="4dp"
+                    android:text="Kembali"
+                    android:textColor="@color/black"
+                    app:backgroundTint="@color/orange" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

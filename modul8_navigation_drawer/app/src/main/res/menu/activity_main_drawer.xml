@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <!-- KELOMPOK 1: Menu Utama Utama (Home, Gallery, Slideshow) -->
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_menu_camera"
+            android:title="@string/menu_home" />
+        <item
+            android:id="@+id/nav_gallery"
+            android:icon="@drawable/ic_menu_gallery"
+            android:title="@string/menu_gallery" />
+        <item
+            android:id="@+id/nav_slideshow"
+            android:icon="@drawable/ic_menu_slideshow"
+            android:title="@string/menu_slideshow" />
+    </group>
+
+    <!-- KELOMPOK 2: Menu Kategori Surat (Mail) Berdasarkan Halaman 115 Modul -->
+    <item android:title="@string/menu_mail">
+        <menu>
+            <item
+                android:id="@+id/nav_inbox"
+                android:icon="@drawable/ic_menu_inbox"
+                android:title="@string/menu_inbox" />
+            <item
+                android:id="@+id/nav_unread"
+                android:icon="@drawable/ic_menu_unread"
+                android:title="@string/menu_unread" />
+            <item
+                android:id="@+id/nav_send"
+                android:icon="@drawable/ic_menu_send"
+                android:title="@string/menu_send" />
+            <item
+                android:id="@+id/nav_draft"
+                android:icon="@drawable/ic_menu_draft"
+                android:title="@string/menu_draft" />
+        </menu>
+    </item>
+
+    <!-- Aksi Tambahan: Settings -->
+    <item
+        android:id="@+id/action_settings"
+        android:orderInCategory="100"
+        android:title="@string/action_settings"
+        app:showAsAction="never"/>
+
+    <!-- Tambahkan item ini di dalam struktur <group> atau sesuai posisi menu yang kamu mau -->
+    <item
+        android:id="@+id/nav_send"
+        android:icon="@android:drawable/ic_menu_send"
+        android:title="Send" />
+
+    <item
+        android:id="@+id/nav_draft"
+        android:icon="@android:drawable/ic_menu_edit"
+        android:title="Draft" />
+
+</menu>

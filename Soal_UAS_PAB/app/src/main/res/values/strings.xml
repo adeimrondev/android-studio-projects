@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Soal_UAS_PAB</string>
+
+    <string-array name="prodi_array">
+        <item>Teknik Informatika</item>
+        <item>Sistem Informasi</item>
+        <item>Manajemen Informatika</item>
+    </string-array>
+</resources>

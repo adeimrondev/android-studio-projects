@@ -1,0 +1,86 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="10dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Masukan Nama Anda :"
+            android:textColor="#000000" />
+
+        <EditText
+            android:id="@+id/nama"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Isikan Nama Lengkap Anda" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:text="Status"
+            android:textColor="#000000" />
+
+        <CheckBox
+            android:id="@+id/cbMenikah"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Menikah" />
+
+        <RadioGroup
+            android:id="@+id/rgGolongan"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/rbGolongan1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Golongan 1"
+                android:checked="true" />
+
+            <RadioButton
+                android:id="@+id/rbGolongan2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Golongan 2" />
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/hitung"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:onClick="hitung"
+            android:text="Hitung Gaji" />
+
+        <TextView
+            android:id="@+id/outputNama"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:textSize="20sp" />
+
+        <TextView
+            android:id="@+id/outputStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:textSize="20sp" />
+
+        <TextView
+            android:id="@+id/outputGaji"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:textSize="30sp" />
+
+    </LinearLayout>
+</ScrollView>

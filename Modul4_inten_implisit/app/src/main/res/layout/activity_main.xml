@@ -1,0 +1,69 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CONTOH INTENT IMPLISIT"
+        android:textStyle="bold"
+        android:layout_gravity="center"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- URL -->
+    <EditText
+        android:id="@+id/edt_url"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Masukan URL"/>
+
+    <Button
+        android:id="@+id/btn_buka_browser"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Buka Browser"
+        android:layout_marginBottom="10dp"/>
+
+    <!-- Telepon -->
+    <EditText
+        android:id="@+id/edt_telepon"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Masukan Nomor Telepon"/>
+
+    <Button
+        android:id="@+id/btn_buka_telepon"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Panggil Nomor Telepon"
+        android:layout_marginBottom="10dp"/>
+
+    <!-- Email -->
+    <EditText
+        android:id="@+id/edt_email"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Alamat Email"/>
+
+    <EditText
+        android:id="@+id/edt_subject"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Masukan subjek email"/>
+
+    <EditText
+        android:id="@+id/edt_isi_email"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Masukkan isi email"/>
+
+    <Button
+        android:id="@+id/btn_kirim_email"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Kirim Email"/>
+
+</LinearLayout>
